@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <STyle>
+        *{
+            padding: 0;
+            margin: 0;
+            font-family: sans-serif;
+            box-sizing: border-box;
+        }
+        .hero{
+            width: 100%;
+            height: 100vh;
+            background-color: black;
+        }
+        nav{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-left: 45px;
+            padding-top: 8px;
+            padding-left: 8px;
+        }
+        .logo{
+            color: blue;
+            font-size: 37px;
+            letter-spacing: 1px
+        }
+        span{
+            color: whitesmoke;
+        }
+        nav ul li{
+            list-style: none;
+            display: inline-block;
+            padding: 10px 24px;
+        }
+        nav ul li a{
+            color: blue;
+            text-decoration: none;
+            font-weight: bold;
+            text-transform: capitalize;
+        }
+        nav ul li a:hover{
+            color: whitesmoke;
+        }
+        .btn{
+            background-color: blue;
+            color: whitesmoke;
+            font-weight: bold;
+            text-decoration: none;
+            border-radius: 25px;
+            border: 2px solid transparent;
+            padding: 15px 25px;
+            transition: .3s;
+            cursor: pointer;
+        }
+        .btn:hover{
+            transform: scale(1.2);
+        }
+        .content{
+            position: absolute;
+            top: 50%;
+            left: 8%;
+            transform: translateY(-50%);
+        }
+        h4{
+            color: whitesmoke;
+            letter-spacing: 2px;
+            font-size: 20px;
+        }
+        h1{
+            color: blue;
+            margin: 20px 0px 20px;
+            font-size: 70px;
+        }
+        h3{
+            color: whitesmoke;
+            font-size: 25px;
+            margin-bottom: 50px;
+        }
+        .btnn{
+            background-color: blue;
+            color: whitesmoke;
+            font-weight: bold;
+            text-decoration: none;
+            border-radius: 25px;
+            border: 2px solid transparent;
+            padding: 15px 25px;
+            transition: .3s;
+            cursor: pointer;
+        }
+        .btnn:hover{
+            transform: scale(1.2);  
+        }
+        img{
+            margin-left: 750px;
+            margin-top: 95px;
+            border-radius: 20px;
+        }
+    </STyle>
+</head>
+<body>
+    <div class="hero">
+        <nav>
+            <h2 class="logo">Ado<span>niz</span></h2>
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Pages</a></li>
+                <li><a href="#">Services</a></li>
+                <li><a href="#">contact</a></li>
+            </ul>
+            <button class="btn">Subscribe</button>
+        </nav>
+        <img src="image37.avif">
+        <div class="content">
+            <h4>Hello, My name is</h4>
+            <h1>Adoniz <span>Webb</span></h1>
+            <h3>I' Am A Web Developer</h3>
+            <button class="btnn">Hire Me</button>
+        </div>
+    </div>
+</body>
+</html>

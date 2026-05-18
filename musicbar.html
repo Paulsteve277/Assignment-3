@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+    <style>
+        *{
+            padding: 0;
+            margin: 0;
+            text-decoration: none;
+            box-sizing: border-box;
+            font-family: sans-serif;
+        }
+        .hero{
+            height: 100vh;
+            width: 100%;
+        }
+        nav{
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding-top: 45px;
+            padding-right: 8%;
+            padding-left: 8%;
+        }
+        .logo{
+            color: aliceblue;
+            font-size: 34px;
+            letter-spacing: 1px;
+            cursor: pointer;
+        }
+        span{
+            color: aqua;
+        }
+        nav ul li{
+            list-style: none;
+            display: inline-block;
+            padding: 10px 25px;
+        }
+        nav ul li a{
+            color: aqua;
+            text-decoration: none;
+            text-transform: capitalize;
+            font-weight: bold;
+            font-size: 20px;
+        }
+        nav ul li a:hover{
+            color: aliceblue;
+        }
+        button{
+             background-color: aqua;
+            color: aliceblue;
+            text-decoration: none;
+            border: 2px solid transparent;
+            font-weight: bold;
+            font-size: 20px;
+            padding: 10px 25px;
+            border-radius: 30px;
+            transition: .3s;
+        }
+        button:hover{
+            transform: scale(1.1);
+        }
+        .content{
+             position:absolute;
+            top: 50%;
+            left: 8%;
+            transform: translateY(-50%);
+        }
+        h1{
+             color: aqua;
+            margin: 20px 0px 20px;
+        }
+        h3{
+            color: white;
+            font-size: 20px;
+            margin-bottom: 50px;
+        }
+        img{
+            height: 85%;
+            width: 60%;
+            position: absolute;
+            top: 115px;
+            bottom: 60px;
+            left: 800px;
+        } 
+
+
+    </style>
+</head>
+<body background="music scene.jpg" style="background-repeat: no-repeat; background-size: cover;">
+    <div class="hero">
+        <nav>
+            <h2 class="logo">Music <span>Live</span></h2>
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Discover</a></li>
+                <li><a href="#">Hits</a></li>
+                <li><a href="#">Artist</a></li>
+            </ul>
+            <button type="button">Subscribe</button>
+        </nav> 
+        <img src="Singing joyfully with blue headphones.png"> 
+        
+        <div class="content">
+            <h1>LIVE YOUR DAY WITH GOOD MUSIC</h1>
+            <h3>Feel the rhythm. Catch the vibe.
+Your sound, your moment— <br>turn it all the way up.
+From smooth melodies to unstoppable beats, <br> we bring you music that moves you. <br>
+Don’t just listen… experience it</h3>
+<button type="btn">Stream Here</button>
+    </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>my hero</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <style>
+        *{
+         margin: 0;
+         padding: 0;
+         box-sizing: border-box;
+        }
+         
+        body{
+            font-family: "monterrat", sans-serif;
+        }
+
+        .container{
+            max-width: 1120px;
+            margin: 0 auto;
+        }
+
+        .header{
+            width: 100%;
+            height: 700px;
+            background-color: red;
+        }
+
+        .layer{
+            background-color: black;
+            height: 650px;
+            border-top-right-radius: 100px;
+            padding-top: 40px;
+        }
+
+        .nav{
+            display: flex;
+            justify-content: space-between;
+            padding: 0 20px;
+        }
+        .nav .logo{
+            color: #ffffff;
+            font-weight: bold;
+            font-size: 30px;
+        }
+        .nav .logo span{
+            color: red;
+        }
+        .nav .nav-menu a{
+            text-decoration: none;
+            color: #ffffff;
+            padding: 10px 20px;
+            background-color: red;
+            border-top-right-radius: 10px;
+            margin-left: 30px;
+            justify-content: space-between;
+            position: relative;
+        }
+        .nav .nav-menu a:hover{
+            color: #24203b;
+            border: 1px solid #ffffff;
+        }
+        .dropdown_menu{
+            display: block;
+            position: absolute;
+            margin-left: 485px;
+            margin-top: 19px;
+        }
+        .hero-box{
+            display: flex;
+            padding-top: 150px;
+            color: #ffffff;
+        }
+        .hero-box .left-side{
+            width: 50%;
+            padding: 20px;
+        }
+        .hero-box .left-side h2{
+            text-transform: uppercase;
+            font-size: 30px;
+            line-height: 2;
+        }
+        .hero-box .left-side h4{
+            font-size: 20px;
+            text-transform: uppercase;
+            line-height: 2;
+        }
+        .hero-box .left-side p{
+            margin-bottom: 30px;
+            font-size: 20px;
+        }
+        .hero-box .left-side a{
+            background-color: red;
+            padding: 15px 30px;
+            border-top-right-radius: 10px;
+            color: #ffffff;
+            display: inline-block;
+            text-transform: uppercase;
+        }
+        .hero-box .left-side a:hover{
+            background-color: #ffffff;
+            color: red;
+            transition: .2s;
+        }
+        /* right side */
+        .hero-box .right-side{
+            width: 50%;
+        }
+        .hero-box .right-side .image-box{
+            width: 450px;
+            height: 420px;
+            margin-bottom: 50px;
+            border-top-right-radius: 20px;
+        }
+        .hero-box .right-side .image-box::before{
+            width: 100%;
+            height: 100%;
+            border: 5px solid #ffffff;
+            position: absolute;
+            top: 0;
+            left: 20px;
+            border-top-right-radius: 20px;
+        }
+        .hero-box .right-side .image-box .profile-image{
+            background-image: url(image37.avif);
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            height: 100%;
+        }
+
+    </style>
+    
+</head>
+<body>
+    <div class="header">
+        <div class="layer">
+            <div class="container">
+                <div class="nav">
+                    <div class="logo">
+                        Pau<span>Stev</span>
+                    </div>
+                    <div class="nav-menu">
+                        <a href="#">Home</a>
+                        <a href="about.html">About</a>
+                        <a href="our service.html">Services</a>
+                        <a href="#">Blog</a>
+                        <a href="#">Pages <i class="fas fa-caret-down"></i></a>
+                        
+                    </div>
+
+                </div>
+                <div class="hero-box">
+                <div class="left-side">
+                    <h2>Front-End <span>Developer</span></h2>
+                    <h4>Front-End Guy</h4>
+                    <p>I'm A Website Developer With A Knack For Creating Dope Online Experiences. <br>From Sleek Design To Smooth Funtionality, <br>I Got You Covered!</p>
+                    <a href="#">Hire Me</a>
+                    </div>
+                    <div class="right-side">
+                        <div class="image-box">
+                            <div class="profile-image">
+                                
+
+                            </div>
+                            
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</body>
+</html>

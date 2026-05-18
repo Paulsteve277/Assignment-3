@@ -1,0 +1,1153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        /*
+==============================
+NGO WEBSITE CSS STYLESHEET
+Save as: styles.css
+==============================
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f9fafb;
+  color: #333;
+  scroll-behavior: smooth;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+header {
+  position: fixed;
+  width: 100%;
+  top: 0;
+  left: 0;
+  background: #fff;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+  z-index: 1000;
+}
+
+.navbar {
+  max-width: 1200px;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+}
+
+.logo {
+  font-size: 28px;
+  font-weight: bold;
+  color: #15803d;
+}
+
+nav a {
+  margin-left: 20px;
+  text-decoration: none;
+  color: #333;
+  font-weight: 600;
+}
+
+nav a:hover {
+  color: #16a34a;
+}
+
+.hero {
+  height: 100vh;
+  background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1529156069898-49953e39b3ac?q=80&w=1600');
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: white;
+  padding: 20px;
+}
+
+.hero-content h1 {
+  font-size: 60px;
+  margin-bottom: 20px;
+}
+
+.hero-content p {
+  font-size: 20px;
+  max-width: 700px;
+  margin: auto;
+  line-height: 1.7;
+}
+
+.hero-buttons {
+  margin-top: 30px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 15px 35px;
+  border-radius: 12px;
+  text-decoration: none;
+  font-weight: bold;
+  margin: 10px;
+  transition: 0.3s ease;
+}
+
+.btn-primary {
+  background: #16a34a;
+  color: white;
+}
+
+.btn-primary:hover {
+  background: #15803d;
+}
+
+.btn-secondary {
+  background: white;
+  color: #111;
+}
+
+.btn-secondary:hover {
+  background: #ddd;
+}
+
+section {
+  padding: 100px 20px;
+}
+
+.container {
+  max-width: 1200px;
+  margin: auto;
+}
+
+.section-title {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.section-title h2 {
+  font-size: 42px;
+  margin-bottom: 15px;
+}
+
+.grid {
+  display: grid;
+  gap: 30px;
+}
+
+.grid-2 {
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+}
+
+.grid-3 {
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+}
+
+.card {
+  background: white;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+  transition: 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+}
+
+.card img {
+  width: 100%;
+  border-radius: 20px;
+}
+
+.green {
+  color: #15803d;
+}
+
+.impact-box {
+  background: #16a34a;
+  color: white;
+  text-align: center;
+  padding: 40px;
+  border-radius: 20px;
+}
+
+.impact-box h3 {
+  font-size: 45px;
+  margin-bottom: 10px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 15px;
+  margin-bottom: 20px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+}
+
+.contact-form button {
+  background: #16a34a;
+  color: white;
+  border: none;
+  padding: 15px 30px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.contact-form button:hover {
+  background: #15803d;
+}
+
+footer {
+  background: black;
+  color: #bbb;
+  text-align: center;
+  padding: 30px;
+}
+
+@media (max-width: 768px) {
+  .hero-content h1 {
+    font-size: 40px;
+  }
+
+  nav {
+    display: none;
+  }
+
+  section {
+    padding: 80px 20px;
+  }
+}
+*/
+
+export default function NGOWebsite() {
+  const programs = [
+    {
+      title: "Education Support",
+      desc: "Providing school materials, scholarships, and mentorship for underprivileged children.",
+      result: "5,000+ children supported",
+    },
+    {
+      title: "Food Outreach",
+      desc: "Weekly food distribution programs for vulnerable families and communities.",
+      result: "20,000 meals distributed",
+    },
+    {
+      title: "Healthcare Access",
+      desc: "Free medical outreach and health awareness campaigns in rural communities.",
+      result: "10 rural clinics organized",
+    },
+  ];
+
+  const team = [
+    {
+      name: "Sarah Johnson",
+      role: "Founder & Director",
+      img: "https://images.unsplash.com/photo-1494790108377-be9c29b29330?q=80&w=400",
+    },
+    {
+      name: "Michael Adams",
+      role: "Operations Manager",
+      img: "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?q=80&w=400",
+    },
+    {
+      name: "Grace Williams",
+      role: "Volunteer Coordinator",
+      img: "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?q=80&w=400",
+    },
+  ];
+
+  const news = [
+    {
+      title: "Back-To-School Campaign Reaches 1,000 Students",
+      date: "May 2026",
+    },
+    {
+      title: "Community Health Outreach in Rural Areas",
+      date: "April 2026",
+    },
+    {
+      title: "Volunteers Join Our Monthly Food Drive",
+      date: "March 2026",
+    },
+  ];
+
+  return (
+    <div className="font-sans bg-gray-50 text-gray-800 scroll-smooth">
+      {/* Navbar */}
+      <header className="fixed top-0 left-0 w-full bg-white shadow z-50">
+        <div className="max-w-7xl mx-auto flex justify-between items-center px-6 py-4">
+          <h1 className="text-2xl font-bold text-green-700">HopeRise NGO</h1>
+
+          <nav className="hidden md:flex gap-6 font-medium">
+            <a href="#home" className="hover:text-green-600">Home</a>
+            <a href="#about" className="hover:text-green-600">About</a>
+            <a href="#programs" className="hover:text-green-600">Programs</a>
+            <a href="#impact" className="hover:text-green-600">Impact</a>
+            <a href="#involved" className="hover:text-green-600">Get Involved</a>
+            <a href="#news" className="hover:text-green-600">News</a>
+            <a href="#contact" className="hover:text-green-600">Contact</a>
+          </nav>
+        </div>
+      </header>
+
+      {/* Hero Section */}
+      <section
+        id="home"
+        className="min-h-screen flex items-center bg-cover bg-center relative"
+        style={{
+          backgroundImage:
+            "url('https://images.unsplash.com/photo-1529156069898-49953e39b3ac?q=80&w=1600')",
+        }}
+      >
+        <div className="absolute inset-0 bg-black/60"></div>
+
+        <div className="relative z-10 max-w-4xl mx-auto px-6 text-white text-center">
+          <h2 className="text-5xl md:text-6xl font-bold leading-tight mb-6">
+            Empowering Communities. Changing Lives.
+          </h2>
+
+          <p className="text-lg md:text-xl mb-8 max-w-2xl mx-auto">
+            We provide education, food support, and healthcare services to
+            vulnerable communities across Africa.
+          </p>
+
+          <div className="flex flex-col md:flex-row justify-center gap-4">
+            <button className="bg-green-600 hover:bg-green-700 transition px-8 py-4 rounded-2xl text-lg font-semibold shadow-lg">
+              Donate
+            </button>
+
+            <a
+              href="#about"
+              className="bg-white text-gray-900 hover:bg-gray-200 transition px-8 py-4 rounded-2xl text-lg font-semibold shadow-lg"
+            >
+              Learn More
+            </a>
+          </div>
+        </div>
+      </section>
+
+      {/* About Us */}
+      <section id="about" className="py-24 bg-white">
+        <div className="max-w-7xl mx-auto px-6">
+          <div className="text-center mb-16">
+            <h2 className="text-4xl font-bold mb-4">About Us</h2>
+            <p className="text-gray-600 max-w-2xl mx-auto">
+              We are a non-profit organization dedicated to improving lives
+              through sustainable humanitarian programs.
+            </p>
+          </div>
+
+          <div className="grid md:grid-cols-2 gap-12 mb-20">
+            <div className="bg-gray-100 p-8 rounded-3xl shadow-sm">
+              <h3 className="text-2xl font-bold mb-4 text-green-700">
+                Our Mission
+              </h3>
+              <p>
+                To provide access to quality education, food, and healthcare
+                services for underserved communities while promoting dignity and
+                hope.
+              </p>
+            </div>
+
+            <div className="bg-gray-100 p-8 rounded-3xl shadow-sm">
+              <h3 className="text-2xl font-bold mb-4 text-green-700">
+                Our Vision
+              </h3>
+              <p>
+                A world where every child and family has the opportunity to
+                thrive regardless of social or economic background.
+              </p>
+            </div>
+          </div>
+
+          <div className="grid md:grid-cols-2 gap-12 items-center mb-20">
+            <img
+              src="https://images.unsplash.com/photo-1517048676732-d65bc937f952?q=80&w=1200"
+              alt="NGO Story"
+              className="rounded-3xl shadow-lg h-full object-cover"
+            />
+
+            <div>
+              <h3 className="text-3xl font-bold mb-6">Our Story</h3>
+              <p className="text-gray-700 mb-4 leading-8">
+                HopeRise NGO was founded in 2018 after witnessing the daily
+                struggles faced by vulnerable families lacking access to food,
+                healthcare, and education.
+              </p>
+
+              <p className="text-gray-700 leading-8">
+                What began as a small community outreach program has grown into
+                a recognized humanitarian organization impacting thousands of
+                lives every year.
+              </p>
+            </div>
+          </div>
+
+          {/* Team */}
+          <div>
+            <h3 className="text-3xl font-bold text-center mb-12">
+              Meet Our Team
+            </h3>
+
+            <div className="grid md:grid-cols-3 gap-8">
+              {team.map((member, index) => (
+                <div
+                  key={index}
+                  className="bg-gray-100 rounded-3xl overflow-hidden shadow hover:shadow-xl transition"
+                >
+                  <img
+                    src={member.img}
+                    alt={member.name}
+                    className="w-full h-80 object-cover"
+                  />
+
+                  <div className="p-6 text-center">
+                    <h4 className="text-xl font-bold">{member.name}</h4>
+                    <p className="text-gray-600">{member.role}</p>
+                  </div>
+                </div>
+              ))}
+            </div>
+          </div>
+
+          {/* Legal Status */}
+          <div className="mt-20 bg-green-50 border border-green-200 p-8 rounded-3xl">
+            <h3 className="text-2xl font-bold mb-4 text-green-700">
+              Registration & Legal Status
+            </h3>
+            <p>
+              Registered Non-Profit Organization | Charity Number: NGO-2026-4589
+            </p>
+          </div>
+        </div>
+      </section>
+
+      {/* Programs */}
+      <section id="programs" className="py-24 bg-gray-100">
+        <div className="max-w-7xl mx-auto px-6">
+          <div className="text-center mb-16">
+            <h2 className="text-4xl font-bold mb-4">Our Programs</h2>
+            <p className="text-gray-600 max-w-2xl mx-auto">
+              We tackle real problems through sustainable community-driven
+              initiatives.
+            </p>
+          </div>
+
+          <div className="grid md:grid-cols-3 gap-8">
+            {programs.map((program, index) => (
+              <div
+                key={index}
+                className="bg-white rounded-3xl p-8 shadow hover:shadow-xl transition"
+              >
+                <h3 className="text-2xl font-bold mb-4 text-green-700">
+                  {program.title}
+                </h3>
+
+                <p className="text-gray-700 mb-6">{program.desc}</p>
+
+                <div className="bg-green-100 text-green-800 font-semibold p-4 rounded-2xl">
+                  {program.result}
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Impact */}
+      <section id="impact" className="py-24 bg-white">
+        <div className="max-w-7xl mx-auto px-6">
+          <div className="text-center mb-16">
+            <h2 className="text-4xl font-bold mb-4">
+              Impact & Transparency
+            </h2>
+            <p className="text-gray-600 max-w-2xl mx-auto">
+              Accountability and measurable results are at the center of our
+              work.
+            </p>
+          </div>
+
+          <div className="grid md:grid-cols-4 gap-8 mb-16">
+            <div className="bg-green-600 text-white p-8 rounded-3xl text-center">
+              <h3 className="text-4xl font-bold mb-2">15K+</h3>
+              <p>Lives Impacted</p>
+            </div>
+
+            <div className="bg-green-600 text-white p-8 rounded-3xl text-center">
+              <h3 className="text-4xl font-bold mb-2">120+</h3>
+              <p>Volunteers</p>
+            </div>
+
+            <div className="bg-green-600 text-white p-8 rounded-3xl text-center">
+              <h3 className="text-4xl font-bold mb-2">30+</h3>
+              <p>Communities Reached</p>
+            </div>
+
+            <div className="bg-green-600 text-white p-8 rounded-3xl text-center">
+              <h3 className="text-4xl font-bold mb-2">90%</h3>
+              <p>Funds Used For Programs</p>
+            </div>
+          </div>
+
+          <div className="grid md:grid-cols-2 gap-10">
+            <div className="bg-gray-100 p-8 rounded-3xl">
+              <h3 className="text-2xl font-bold mb-4">Financial Breakdown</h3>
+              <ul className="space-y-4">
+                <li>70% — Community Programs</li>
+                <li>20% — Operations</li>
+                <li>10% — Fundraising</li>
+              </ul>
+            </div>
+
+            <div className="bg-gray-100 p-8 rounded-3xl">
+              <h3 className="text-2xl font-bold mb-4">Partners & Funders</h3>
+              <div className="grid grid-cols-2 gap-4 text-center">
+                <div className="bg-white p-4 rounded-xl shadow">UNICEF</div>
+                <div className="bg-white p-4 rounded-xl shadow">WHO</div>
+                <div className="bg-white p-4 rounded-xl shadow">LocalGov</div>
+                <div className="bg-white p-4 rounded-xl shadow">Aid Africa</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Get Involved */}
+      <section id="involved" className="py-24 bg-green-700 text-white">
+        <div className="max-w-7xl mx-auto px-6">
+          <div className="text-center mb-16">
+            <h2 className="text-4xl font-bold mb-4">Get Involved</h2>
+            <p className="max-w-2xl mx-auto text-green-100">
+              Join us in creating lasting change through donations, volunteering,
+              and advocacy.
+            </p>
+          </div>
+
+          <div className="grid md:grid-cols-3 gap-8">
+            <div className="bg-white text-gray-800 p-8 rounded-3xl shadow-lg">
+              <h3 className="text-2xl font-bold mb-4">Donate</h3>
+              <p className="mb-4">
+                Your contribution helps us provide food, education, and medical
+                care.
+              </p>
+
+              <ul className="mb-6 space-y-2">
+                <li>$10 — Feeds a family</li>
+                <li>$50 — Supports a child’s education</li>
+                <li>$100 — Funds medical outreach</li>
+              </ul>
+
+              <button className="bg-green-600 text-white px-6 py-3 rounded-xl hover:bg-green-700 transition">
+                Donate Now
+              </button>
+            </div>
+
+            <div className="bg-white text-gray-800 p-8 rounded-3xl shadow-lg">
+              <h3 className="text-2xl font-bold mb-4">Volunteer</h3>
+              <p className="mb-6">
+                Become part of our volunteer network and make direct impact in
+                communities.
+              </p>
+
+              <button className="bg-green-600 text-white px-6 py-3 rounded-xl hover:bg-green-700 transition">
+                Apply to Volunteer
+              </button>
+            </div>
+
+            <div className="bg-white text-gray-800 p-8 rounded-3xl shadow-lg">
+              <h3 className="text-2xl font-bold mb-4">Advocacy & Events</h3>
+              <p className="mb-6">
+                Join awareness campaigns, outreach programs, and community
+                events.
+              </p>
+
+              <button className="bg-green-600 text-white px-6 py-3 rounded-xl hover:bg-green-700 transition">
+                View Events
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* News */}
+      <section id="news" className="py-24 bg-gray-100">
+        <div className="max-w-7xl mx-auto px-6">
+          <div className="text-center mb-16">
+            <h2 className="text-4xl font-bold mb-4">News & Stories</h2>
+            <p className="text-gray-600 max-w-2xl mx-auto">
+              Stay updated with our latest projects, stories, and community
+              impact.
+            </p>
+          </div>
+
+          <div className="grid md:grid-cols-3 gap-8">
+            {news.map((item, index) => (
+              <div
+                key={index}
+                className="bg-white rounded-3xl overflow-hidden shadow hover:shadow-xl transition"
+              >
+                <img
+                  src="https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?q=80&w=1200"
+                  alt="News"
+                  className="w-full h-60 object-cover"
+                />
+
+                <div className="p-6">
+                  <p className="text-green-700 font-semibold mb-2">
+                    {item.date}
+                  </p>
+
+                  <h3 className="text-xl font-bold mb-4">{item.title}</h3>
+
+                  <button className="text-green-700 font-semibold hover:underline">
+                    Read More
+                  </button>
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* FAQ */}
+      <section className="py-24 bg-white">
+        <div className="max-w-4xl mx-auto px-6">
+          <div className="text-center mb-16">
+            <h2 className="text-4xl font-bold mb-4">Frequently Asked Questions</h2>
+          </div>
+
+          <div className="space-y-6">
+            <div className="bg-gray-100 p-6 rounded-2xl">
+              <h3 className="font-bold mb-2">How can I donate?</h3>
+              <p>You can donate securely through our online donation platform.</p>
+            </div>
+
+            <div className="bg-gray-100 p-6 rounded-2xl">
+              <h3 className="font-bold mb-2">Do you provide volunteer certificates?</h3>
+              <p>Yes, active volunteers receive official certificates.</p>
+            </div>
+
+            <div className="bg-gray-100 p-6 rounded-2xl">
+              <h3 className="font-bold mb-2">Where do you operate?</h3>
+              <p>We currently operate in multiple rural and urban communities across Africa.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Contact */}
+      <section id="contact" className="py-24 bg-gray-900 text-white">
+        <div className="max-w-7xl mx-auto px-6">
+          <div className="text-center mb-16">
+            <h2 className="text-4xl font-bold mb-4">Contact Us</h2>
+            <p className="text-gray-300 max-w-2xl mx-auto">
+              We'd love to hear from you. Reach out for donations,
+              partnerships, volunteering, or inquiries.
+            </p>
+          </div>
+
+          <div className="grid md:grid-cols-2 gap-12">
+            <div>
+              <h3 className="text-2xl font-bold mb-6">Contact Information</h3>
+
+              <div className="space-y-4 text-gray-300">
+                <p>Email: contact@hoperise.org</p>
+                <p>Phone: +234 800 000 0000</p>
+                <p>Address: Lagos, Nigeria</p>
+              </div>
+
+              <div className="mt-8 rounded-3xl overflow-hidden shadow-lg">
+                <iframe
+                  title="map"
+                  src="https://maps.google.com/maps?q=lagos&t=&z=13&ie=UTF8&iwloc=&output=embed"
+                  className="w-full h-80 border-0"
+                ></iframe>
+              </div>
+            </div>
+
+            <div className="bg-white text-gray-800 p-8 rounded-3xl shadow-lg">
+              <h3 className="text-2xl font-bold mb-6">Send a Message</h3>
+
+              <form className="space-y-6">
+                <input
+                  type="text"
+                  placeholder="Full Name"
+                  className="w-full border border-gray-300 rounded-xl p-4"
+                />
+
+                <input
+                  type="email"
+                  placeholder="Email Address"
+                  className="w-full border border-gray-300 rounded-xl p-4"
+                />
+
+                <textarea
+                  rows="5"
+                  placeholder="Your Message"
+                  className="w-full border border-gray-300 rounded-xl p-4"
+                ></textarea>
+
+                <button
+                  type="submit"
+                  className="bg-green-600 hover:bg-green-700 transition text-white px-8 py-4 rounded-xl font-semibold"
+                >
+                  Send Message
+                </button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Footer */}
+      <footer className="bg-black text-gray-400 py-8 text-center">
+        <p>© 2026 HopeRise NGO. All rights reserved.</p>
+        <p className="mt-2">Privacy Policy | Terms & Conditions</p>
+      </footer>
+    </div>
+  );
+}
+
+    </style>
+</head>
+<body>
+    <div className="font-sans bg-gray-50 text-gray-800 scroll-smooth">
+      {/* Navbar */}
+      <header className="fixed top-0 left-0 w-full bg-white shadow z-50">
+        <div className="max-w-7xl mx-auto flex justify-between items-center px-6 py-4">
+          <h1 className="text-2xl font-bold text-green-700">HopeRise NGO</h1>
+
+          <nav className="hidden md:flex gap-6 font-medium">
+            <a href="#home" className="hover:text-green-600">Home</a>
+            <a href="#about" className="hover:text-green-600">About</a>
+            <a href="#programs" className="hover:text-green-600">Programs</a>
+            <a href="#impact" className="hover:text-green-600">Impact</a>
+            <a href="#involved" className="hover:text-green-600">Get Involved</a>
+            <a href="#news" className="hover:text-green-600">News</a>
+            <a href="#contact" className="hover:text-green-600">Contact</a>
+          </nav>
+        </div>
+      </header>
+
+      {/* Hero Section */}
+      <section
+        id="home"
+        className="min-h-screen flex items-center bg-cover bg-center relative"
+      >
+        <div className="absolute inset-0 bg-black/60"></div>
+
+        <div className="relative z-10 max-w-4xl mx-auto px-6 text-white text-center">
+          <h2 className="text-5xl md:text-6xl font-bold leading-tight mb-6">
+            Empowering Communities. Changing Lives.
+          </h2>
+
+          <p className="text-lg md:text-xl mb-8 max-w-2xl mx-auto">
+            We provide education, food support, and healthcare services to
+            vulnerable communities across Africa.
+          </p>
+
+          <div className="flex flex-col md:flex-row justify-center gap-4">
+            <button className="bg-green-600 hover:bg-green-700 transition px-8 py-4 rounded-2xl text-lg font-semibold shadow-lg">
+              Donate
+            </button>
+
+            <a
+              href="#about"
+              className="bg-white text-gray-900 hover:bg-gray-200 transition px-8 py-4 rounded-2xl text-lg font-semibold shadow-lg"
+            >
+              Learn More
+            </a>
+          </div>
+        </div>
+      </section>
+
+      {/* About Us */}
+      <section id="about" className="py-24 bg-white">
+        <div className="max-w-7xl mx-auto px-6">
+          <div className="text-center mb-16">
+            <h2 className="text-4xl font-bold mb-4">About Us</h2>
+            <p className="text-gray-600 max-w-2xl mx-auto">
+              We are a non-profit organization dedicated to improving lives
+              through sustainable humanitarian programs.
+            </p>
+          </div>
+
+          <div className="grid md:grid-cols-2 gap-12 mb-20">
+            <div className="bg-gray-100 p-8 rounded-3xl shadow-sm">
+              <h3 className="text-2xl font-bold mb-4 text-green-700">
+                Our Mission
+              </h3>
+              <p>
+                To provide access to quality education, food, and healthcare
+                services for underserved communities while promoting dignity and
+                hope.
+              </p>
+            </div>
+
+            <div className="bg-gray-100 p-8 rounded-3xl shadow-sm">
+              <h3 className="text-2xl font-bold mb-4 text-green-700">
+                Our Vision
+              </h3>
+              <p>
+                A world where every child and family has the opportunity to
+                thrive regardless of social or economic background.
+              </p>
+            </div>
+          </div>
+
+          <div className="grid md:grid-cols-2 gap-12 items-center mb-20">
+            <img
+              src="https://images.unsplash.com/photo-1517048676732-d65bc937f952?q=80&w=1200"
+              alt="NGO Story"
+              className="rounded-3xl shadow-lg h-full object-cover"
+            />
+
+            <div>
+              <h3 className="text-3xl font-bold mb-6">Our Story</h3>
+              <p className="text-gray-700 mb-4 leading-8">
+                HopeRise NGO was founded in 2018 after witnessing the daily
+                struggles faced by vulnerable families lacking access to food,
+                healthcare, and education.
+              </p>
+
+              <p className="text-gray-700 leading-8">
+                What began as a small community outreach program has grown into
+                a recognized humanitarian organization impacting thousands of
+                lives every year.
+              </p>
+            </div>
+          </div>
+
+          {/* Team */}
+          <div>
+            <h3 className="text-3xl font-bold text-center mb-12">
+              Meet Our Team
+            </h3>
+
+            <div className="grid md:grid-cols-3 gap-8">
+              {team.map((member, index) => (
+                <div
+                  key={index}
+                  className="bg-gray-100 rounded-3xl overflow-hidden shadow hover:shadow-xl transition"
+                >
+                  <img
+                    src={member.img}
+                    alt={member.name}
+                    className="w-full h-80 object-cover"
+                  />
+
+                  <div className="p-6 text-center">
+                    <h4 className="text-xl font-bold">{member.name}</h4>
+                    <p className="text-gray-600">{member.role}</p>
+                  </div>
+                </div>
+              ))}
+            </div>
+          </div>
+
+          {/* Legal Status */}
+          <div className="mt-20 bg-green-50 border border-green-200 p-8 rounded-3xl">
+            <h3 className="text-2xl font-bold mb-4 text-green-700">
+              Registration & Legal Status
+            </h3>
+            <p>
+              Registered Non-Profit Organization | Charity Number: NGO-2026-4589
+            </p>
+          </div>
+        </div>
+      </section>
+
+      {/* Programs */}
+      <section id="programs" className="py-24 bg-gray-100">
+        <div className="max-w-7xl mx-auto px-6">
+          <div className="text-center mb-16">
+            <h2 className="text-4xl font-bold mb-4">Our Programs</h2>
+            <p className="text-gray-600 max-w-2xl mx-auto">
+              We tackle real problems through sustainable community-driven
+              initiatives.
+            </p>
+          </div>
+
+          <div className="grid md:grid-cols-3 gap-8">
+            {programs.map((program, index) => (
+              <div
+                key={index}
+                className="bg-white rounded-3xl p-8 shadow hover:shadow-xl transition"
+              >
+                <h3 className="text-2xl font-bold mb-4 text-green-700">
+                  {program.title}
+                </h3>
+
+                <p className="text-gray-700 mb-6">{program.desc}</p>
+
+                <div className="bg-green-100 text-green-800 font-semibold p-4 rounded-2xl">
+                  {program.result}
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Impact */}
+      <section id="impact" className="py-24 bg-white">
+        <div className="max-w-7xl mx-auto px-6">
+          <div className="text-center mb-16">
+            <h2 className="text-4xl font-bold mb-4">
+              Impact & Transparency
+            </h2>
+            <p className="text-gray-600 max-w-2xl mx-auto">
+              Accountability and measurable results are at the center of our
+              work.
+            </p>
+          </div>
+
+          <div className="grid md:grid-cols-4 gap-8 mb-16">
+            <div className="bg-green-600 text-white p-8 rounded-3xl text-center">
+              <h3 className="text-4xl font-bold mb-2">15K+</h3>
+              <p>Lives Impacted</p>
+            </div>
+
+            <div className="bg-green-600 text-white p-8 rounded-3xl text-center">
+              <h3 className="text-4xl font-bold mb-2">120+</h3>
+              <p>Volunteers</p>
+            </div>
+
+            <div className="bg-green-600 text-white p-8 rounded-3xl text-center">
+              <h3 className="text-4xl font-bold mb-2">30+</h3>
+              <p>Communities Reached</p>
+            </div>
+
+            <div className="bg-green-600 text-white p-8 rounded-3xl text-center">
+              <h3 className="text-4xl font-bold mb-2">90%</h3>
+              <p>Funds Used For Programs</p>
+            </div>
+          </div>
+
+          <div className="grid md:grid-cols-2 gap-10">
+            <div className="bg-gray-100 p-8 rounded-3xl">
+              <h3 className="text-2xl font-bold mb-4">Financial Breakdown</h3>
+              <ul className="space-y-4">
+                <li>70% — Community Programs</li>
+                <li>20% — Operations</li>
+                <li>10% — Fundraising</li>
+              </ul>
+            </div>
+
+            <div className="bg-gray-100 p-8 rounded-3xl">
+              <h3 className="text-2xl font-bold mb-4">Partners & Funders</h3>
+              <div className="grid grid-cols-2 gap-4 text-center">
+                <div className="bg-white p-4 rounded-xl shadow">UNICEF</div>
+                <div className="bg-white p-4 rounded-xl shadow">WHO</div>
+                <div className="bg-white p-4 rounded-xl shadow">LocalGov</div>
+                <div className="bg-white p-4 rounded-xl shadow">Aid Africa</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Get Involved */}
+      <section id="involved" className="py-24 bg-green-700 text-white">
+        <div className="max-w-7xl mx-auto px-6">
+          <div className="text-center mb-16">
+            <h2 className="text-4xl font-bold mb-4">Get Involved</h2>
+            <p className="max-w-2xl mx-auto text-green-100">
+              Join us in creating lasting change through donations, volunteering,
+              and advocacy.
+            </p>
+          </div>
+
+          <div className="grid md:grid-cols-3 gap-8">
+            <div className="bg-white text-gray-800 p-8 rounded-3xl shadow-lg">
+              <h3 className="text-2xl font-bold mb-4">Donate</h3>
+              <p className="mb-4">
+                Your contribution helps us provide food, education, and medical
+                care.
+              </p>
+
+              <ul className="mb-6 space-y-2">
+                <li>$10 — Feeds a family</li>
+                <li>$50 — Supports a child’s education</li>
+                <li>$100 — Funds medical outreach</li>
+              </ul>
+
+              <button className="bg-green-600 text-white px-6 py-3 rounded-xl hover:bg-green-700 transition">
+                Donate Now
+              </button>
+            </div>
+
+            <div className="bg-white text-gray-800 p-8 rounded-3xl shadow-lg">
+              <h3 className="text-2xl font-bold mb-4">Volunteer</h3>
+              <p className="mb-6">
+                Become part of our volunteer network and make direct impact in
+                communities.
+              </p>
+
+              <button className="bg-green-600 text-white px-6 py-3 rounded-xl hover:bg-green-700 transition">
+                Apply to Volunteer
+              </button>
+            </div>
+
+            <div className="bg-white text-gray-800 p-8 rounded-3xl shadow-lg">
+              <h3 className="text-2xl font-bold mb-4">Advocacy & Events</h3>
+              <p className="mb-6">
+                Join awareness campaigns, outreach programs, and community
+                events.
+              </p>
+
+              <button className="bg-green-600 text-white px-6 py-3 rounded-xl hover:bg-green-700 transition">
+                View Events
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* News */}
+      <section id="news" className="py-24 bg-gray-100">
+        <div className="max-w-7xl mx-auto px-6">
+          <div className="text-center mb-16">
+            <h2 className="text-4xl font-bold mb-4">News & Stories</h2>
+            <p className="text-gray-600 max-w-2xl mx-auto">
+              Stay updated with our latest projects, stories, and community
+              impact.
+            </p>
+          </div>
+
+          <div className="grid md:grid-cols-3 gap-8">
+            {news.map((item, index) => (
+              <div
+                key={index}
+                className="bg-white rounded-3xl overflow-hidden shadow hover:shadow-xl transition"
+              >
+                <img
+                  src="https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?q=80&w=1200"
+                  alt="News"
+                  className="w-full h-60 object-cover"
+                />
+
+                <div className="p-6">
+                  <p className="text-green-700 font-semibold mb-2">
+                    {item.date}
+                  </p>
+
+                  <h3 className="text-xl font-bold mb-4">{item.title}</h3>
+
+                  <button className="text-green-700 font-semibold hover:underline">
+                    Read More
+                  </button>
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* FAQ */}
+      <section className="py-24 bg-white">
+        <div className="max-w-4xl mx-auto px-6">
+          <div className="text-center mb-16">
+            <h2 className="text-4xl font-bold mb-4">Frequently Asked Questions</h2>
+          </div>
+
+          <div className="space-y-6">
+            <div className="bg-gray-100 p-6 rounded-2xl">
+              <h3 className="font-bold mb-2">How can I donate?</h3>
+              <p>You can donate securely through our online donation platform.</p>
+            </div>
+
+            <div className="bg-gray-100 p-6 rounded-2xl">
+              <h3 className="font-bold mb-2">Do you provide volunteer certificates?</h3>
+              <p>Yes, active volunteers receive official certificates.</p>
+            </div>
+
+            <div className="bg-gray-100 p-6 rounded-2xl">
+              <h3 className="font-bold mb-2">Where do you operate?</h3>
+              <p>We currently operate in multiple rural and urban communities across Africa.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Contact */}
+      <section id="contact" className="py-24 bg-gray-900 text-white">
+        <div className="max-w-7xl mx-auto px-6">
+          <div className="text-center mb-16">
+            <h2 className="text-4xl font-bold mb-4">Contact Us</h2>
+            <p className="text-gray-300 max-w-2xl mx-auto">
+              We'd love to hear from you. Reach out for donations,
+              partnerships, volunteering, or inquiries.
+            </p>
+          </div>
+
+          <div className="grid md:grid-cols-2 gap-12">
+            <div>
+              <h3 className="text-2xl font-bold mb-6">Contact Information</h3>
+
+              <div className="space-y-4 text-gray-300">
+                <p>Email: contact@hoperise.org</p>
+                <p>Phone: +234 800 000 0000</p>
+                <p>Address: Lagos, Nigeria</p>
+              </div>
+
+              <div className="mt-8 rounded-3xl overflow-hidden shadow-lg">
+                <iframe
+                  title="map"
+                  src="https://maps.google.com/maps?q=lagos&t=&z=13&ie=UTF8&iwloc=&output=embed"
+                  className="w-full h-80 border-0"
+                ></iframe>
+              </div>
+            </div>
+
+            <div className="bg-white text-gray-800 p-8 rounded-3xl shadow-lg">
+              <h3 className="text-2xl font-bold mb-6">Send a Message</h3>
+
+              <form className="space-y-6">
+                <input
+                  type="text"
+                  placeholder="Full Name"
+                  className="w-full border border-gray-300 rounded-xl p-4"
+                />
+
+                <input
+                  type="email"
+                  placeholder="Email Address"
+                  className="w-full border border-gray-300 rounded-xl p-4"
+                />
+
+                <textarea
+                  rows="5"
+                  placeholder="Your Message"
+                  className="w-full border border-gray-300 rounded-xl p-4"
+                ></textarea>
+
+                <button
+                  type="submit"
+                  className="bg-green-600 hover:bg-green-700 transition text-white px-8 py-4 rounded-xl font-semibold"
+                >
+                  Send Message
+                </button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Footer */}
+      <footer className="bg-black text-gray-400 py-8 text-center">
+        <p>© 2026 HopeRise NGO. All rights reserved.</p>
+        <p className="mt-2">Privacy Policy | Terms & Conditions</p>
+      </footer>
+    </div>
+
+</body>
+</html>

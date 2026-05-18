@@ -1,0 +1,562 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+    <style>
+        * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #f5f7fa;
+}
+
+/* Navbar */
+.navbar {
+  background: #123f6b;
+  padding: 10px 20px;
+}
+
+.nav-container {
+  max-width: 1200px;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* Logo */
+.logo img {
+  height: 50px;
+}
+
+/* Links */
+.nav-links {
+  display: flex;
+  gap: 30px;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+.nav-links a:hover {
+  color: #dbeafe;
+}
+
+/* Button */
+.login-btn {
+  background: white;
+  color: #123f6b;
+  padding: 8px 18px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.login-btn:hover {
+  background: #dbeafe;
+}
+
+/* Mobile */
+.menu-toggle {
+  display: none;
+  font-size: 24px;
+  color: white;
+  cursor: pointer;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .nav-links {
+    position: absolute;
+    top: 70px;
+    right: 0;
+    background: #123f6b;
+    flex-direction: column;
+    width: 200px;
+    padding: 20px;
+    display: none;
+  }
+
+  .nav-links.active {
+    display: flex;
+  }
+
+  .menu-toggle {
+    display: block;
+  }
+}
+.hero {
+  padding: 80px 20px;
+}
+
+.container {
+  max-width: 900px;
+  margin: auto;
+}
+
+.subtitle {
+  color: #1f4e79;
+  font-size: 28px;
+  margin-bottom: 20px;
+  line-height: 1.3;
+}
+
+h1 {
+  font-size: 56px;
+  font-weight: 700;
+  margin-bottom: 30px;
+  line-height: 1.2;
+}
+
+.cta-btn {
+  background: #123f6b;
+  color: white;
+  border: none;
+  padding: 16px 28px;
+  font-size: 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-bottom: 50px;
+  transition: 0.3s ease;
+}
+
+.cta-btn:hover {
+  background: #0d2f50;
+}
+
+.stats {
+  display: flex;
+  gap: 60px;
+  flex-wrap: wrap;
+}
+
+.stat h2 {
+  font-size: 40px;
+  font-weight: 700;
+}
+
+.stat h2 span {
+  color: #1f4e79;
+}
+
+.stat p {
+  color: #777;
+  margin-top: 5px;
+  font-size: 18px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  h1 {
+    font-size: 40px;
+  }
+
+  .subtitle {
+    font-size: 22px;
+  }
+
+  .stats {
+    gap: 30px;
+  }
+
+  .stat h2 {
+    font-size: 32px;
+  }
+}
+.why-invest {
+  text-align: center;
+  padding: 60px 20px;
+  max-width: 900px;
+  margin: auto;
+}
+
+.badge {
+  display: inline-block;
+  background: #dbeafe;
+  color: #1e3a5f;
+  padding: 10px 18px;
+  border-radius: 8px;
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+
+h1 {
+  font-size: 42px;
+  margin-bottom: 50px;
+  font-weight: 700;
+}
+
+.features {
+  display: flex;
+  flex-direction: column;
+  gap: 50px;
+}
+
+.feature {
+  max-width: 500px;
+  margin: auto;
+}
+
+.icon {
+  font-size: 40px;
+  margin-bottom: 20px;
+  color: #1e3a5f;
+}
+
+.feature h3 {
+  font-size: 22px;
+  margin-bottom: 10px;
+}
+
+.feature p {
+  color: #777;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+/* Responsive */
+@media (min-width: 768px) {
+  .features {
+    flex-direction: row;
+    justify-content: center;
+  }
+
+  .feature {
+    max-width: 300px;
+  }
+}
+/* Section */
+.blog-section {
+  max-width: 500px;
+  width: 100%;
+  margin-left: 35px;
+  gap: 20px;
+}
+
+/* Header */
+.blog-header .tag {
+  display: inline-block;
+  background: #dbeafe;
+  color: #2b6cb0;
+  padding: 8px 14px;
+  border-radius: 10px;
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+.blog-header h1 {
+  font-size: 32px;
+  margin: 10px 0;
+  color: #111;
+}
+
+.explore-link {
+  text-decoration: none;
+  color: #2b6cb0;
+  font-size: 18px;
+  display: inline-block;
+  margin-bottom: 25px;
+}
+
+/* Card */
+.blog-card {
+  background: #fff;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+}
+
+/* Image */
+.image-container {
+  position: relative;
+}
+
+.image-container img {
+  width: 100%;
+  height: 350px;
+  object-fit: cover;
+  border-radius: 20px;
+}
+
+/* Date Badge */
+.date-badge {
+  position: absolute;
+  bottom: 15px;
+  right: 15px;
+  background: #2b6cb0;
+  color: white;
+  padding: 10px 12px;
+  border-radius: 12px;
+  text-align: center;
+}
+
+.date-badge span {
+  display: block;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.date-badge small {
+  font-size: 12px;
+}
+
+/* Content */
+.content {
+  padding: 20px;
+}
+
+.content h2 {
+  font-size: 22px;
+  color: #1a365d;
+  margin-bottom: 15px;
+}
+
+.content p {
+  color: #6b7280;
+  line-height: 1.6;
+  font-size: 15px;
+  margin-bottom: 20px;
+}
+
+/* Read More */
+.read-more {
+  text-decoration: none;
+  color: #2b6cb0;
+  font-weight: 600;
+  font-size: 16px;
+}
+
+.read-more:hover {
+  text-decoration: underline;
+}
+
+    </style>
+</head>
+<body>
+    <header class="navbar">
+  <div class="nav-container">
+
+    <!-- Logo -->
+    <div class="logo">
+      <img src="logo.jpeg" alt="Logo">
+    </div>
+
+    <!-- Navigation Links -->
+    <nav class="nav-links">
+      <a href="#">Home</a>
+      <a href="#">About</a>
+      <a href="#">Properties</a>
+      <a href="#">Blog</a>
+      <a href="#">Contact</a>
+    </nav>
+
+    <!-- Login Button -->
+    <div class="nav-btn">
+      <a href="#" class="login-btn">Login</a>
+    </div>
+
+    <!-- Mobile Menu Icon -->
+    <div class="menu-toggle" onclick="toggleMenu()">
+      ☰
+    </div>
+
+  </div>
+</header>
+
+<script>
+function toggleMenu() {
+  document.querySelector(".nav-links").classList.toggle("active");
+}
+</script>
+
+<!------Hero------->
+<section class="hero">
+
+  <div class="container">
+    
+    <p class="subtitle">
+      Smart & secure real estate investment platform
+    </p>
+
+    <h1>
+      Invest in The Future <br> of Real Estate
+    </h1>
+
+    <button class="cta-btn">Get Started</button>
+
+    <div class="stats">
+
+      <div class="stat">
+        <h2>9K<span>+</span></h2>
+        <p>Member</p>
+      </div>
+
+      <div class="stat">
+        <h2>3K<span>+</span></h2>
+        <p>Investors</p>
+      </div>
+
+      <div class="stat">
+        <h2>20<span>%</span></h2>
+        <p>Average Profit Upto</p>
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!----why invest----->
+<section class="why-invest">
+  
+  <div class="badge">
+    Built to help smart investors invest smarter
+  </div>
+
+  <h1>Why Invest in Real Estate?</h1>
+
+  <div class="features">
+
+    <!-- Feature 1 -->
+    <div class="feature">
+      <div class="icon">
+        💰
+      </div>
+      <h3>Secure Investment</h3>
+      <p>
+        Rest assured with our secure investment solutions, your financial future is protected
+      </p>
+    </div>
+
+    <!-- Feature 2 -->
+    <div class="feature">
+      <div class="icon">
+        🔗
+      </div>
+      <h3>Transparent Platform</h3>
+      <p>
+        Track and manage your investments with full transparency and ease
+      </p>
+    </div>
+    <!-- feature 3 -->
+  <div class="feature">
+    <div class="icon">📈</div>
+    <h3>Passive Income</h3>
+    <p>
+      Explore opportunities for generating passive incomes
+    </p>
+  </div>
+
+  <!-- feature 4 -->
+  <div class="feature">
+    <div class="icon">🎧</div>
+    <h3>24/7 Support</h3>
+    <p>
+      Count on our dedicated support team for prompt and reliable assistance
+    </p>
+  </div>
+
+</div>
+
+  </div>
+
+</section>
+<!---blog section---->
+<section class="blog-section">
+
+  <!-- Header -->
+  <div class="blog-header">
+    <span class="tag">Our Blogs</span>
+    <h1>Latest News & Articles</h1>
+    <a href="#" class="explore-link">Explore →</a>
+  </div>
+
+  <!-- Blog Card -->
+  <div class="blog-card">
+
+    <div class="image-container">
+      <img src="image34.webp" alt="Blog Image">
+
+      <div class="date-badge">
+        <span>24</span>
+        <small>Mar</small>
+      </div>
+    </div>
+
+    <div class="content">
+      <h2>Important Tips for Real Estate Investing Career</h2>
+      <p>
+        Embarking on a journey into real estate investing demands a comprehensive approach
+        that encompasses various critical factors. Here are ten essential tips to guide you...
+      </p>
+
+      <a href="#" class="read-more">Read More</a>
+    </div>
+
+  </div>
+  
+  <!-- Header 2 -->
+  <div class="blog-header 2">
+
+  <!-- Blog Card -->
+  <div class="blog-card 2">
+
+    <div class="image-container 2">
+      <img src="blog image4" alt="Blog Image2">
+
+      <div class="date-badge 2">
+        <span>11</span>
+        <small>May</small>
+      </div>
+    </div>
+
+    <div class="content 2">
+      <h2>What is Turn Key Real Estate Investment?</h2>
+      <p>
+        Investing in Real Estate: Aguide to Turn key Investing investing in Real estate can be a lucrative venture, but it often requires significant time...
+      </p>
+
+      <a href="#" class="read-more">Read More</a>
+    </div>
+
+  </div>
+   <!-- Header 3 -->
+  <div class="blog-header 3">
+
+  <!-- Blog Card -->
+  <div class="blog-card 3">
+
+    <div class="image-container 3">
+      <img src="blog image 5" alt="Blog Image2">
+
+      <div class="date-badge 3">
+        <span>11</span>
+        <small>May</small>
+      </div>
+    </div>
+
+    <div class="content 2">
+      <h2>How to Build Your Estate portfolio</h2>
+      <p>
+        Are you tired of renting and dreaming of owning multiple Properties? transitioning from being a renter to becoming a real estate investor can be...
+      </p>
+
+      <a href="#" class="read-more">Read More</a>
+    </div>
+
+</section>
+</body>
+</html>
